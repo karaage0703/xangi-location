@@ -2,6 +2,10 @@
 
 OwnTracksから本人の最新位置を受信し、xangiが必要なときに参照できる拡張です。位置の取得時刻と精度も返します。
 
+<p>
+  <img src="docs/images/xangi-location-cover.png" width="640" alt="スマートフォンと地図に最新位置を示したイラスト">
+</p>
+
 ## 主な機能
 
 - 認証付きの位置受信と、xangiからの位置参照
